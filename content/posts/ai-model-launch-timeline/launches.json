@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-10-10",
+  "asOf": "2026-11-27",
   "events": [
     {
       "date": "2022-11-30",
@@ -441,6 +441,48 @@
       "label": "Haiku 5.5",
       "url": "https://www.anthropic.com/claude-haiku-5-5",
       "detail": "Claude Haiku 5.5."
+    },
+    {
+      "date": "2026-10-13",
+      "company": "Google",
+      "label": "4 Argon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+      "detail": "Gemini 4 Argon generally available to developers, enterprises and Google AI subscribers."
+    },
+    {
+      "date": "2026-10-28",
+      "company": "Google",
+      "label": "4 Carbon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "detail": "Gemini 4 Carbon limited rollout to cyber defenders via the Fairwind Program; broader availability followed November 10."
+    },
+    {
+      "date": "2026-11-09",
+      "company": "Anthropic",
+      "label": "Fable / Mythos 5.2",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "detail": "Claude Fable 5.2 available via the API; Mythos 5.2 restricted to vetted cyberdefenders and life scientists."
+    },
+    {
+      "date": "2026-11-12",
+      "company": "Google",
+      "label": "4 Hydrogen",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "detail": "Gemini 4 Hydrogen launch, a fast, cost-efficient model for agentic workflows."
+    },
+    {
+      "date": "2026-11-17",
+      "company": "OpenAI",
+      "label": "GPT-6.2 Astra / Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "detail": "GPT-6.2 Astra and Sol launch in ChatGPT Work and Codex."
+    },
+    {
+      "date": "2026-11-18",
+      "company": "Google",
+      "label": "4 Neon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "detail": "Gemini 4 Neon launch, slotting between Hydrogen and Carbon in capability and cost."
     }
   ]
 }
