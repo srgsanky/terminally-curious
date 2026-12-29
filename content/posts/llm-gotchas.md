@@ -19,3 +19,8 @@ LLMs often fall into recurring writing patterns. This living collection identifi
 > Write for readers who have not seen the original prompt. State claims directly and positively. Do not introduce a position only to reject it. Avoid “not X but Y,” “less X and more Y,” and similar contrasts unless the text has established both alternatives and the contrast clarifies the claim. Rewrite negation-first claims as concrete, standalone statements.
 
 **Rule of thumb:** Do not rebut an assumption the text has not introduced.
+
+Other examples:
+
+- “The root cause was not a single automation failure.”
+- “The goal is not to make every learner a network designer.”
