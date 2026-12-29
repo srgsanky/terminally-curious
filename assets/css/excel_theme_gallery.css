@@ -1,0 +1,130 @@
+.excel-theme-gallery {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  margin: 1.5rem 0;
+  text-align: left;
+}
+
+.excel-theme-gallery caption {
+  margin-bottom: 0.6rem;
+  color: var(--text-dim);
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.excel-theme-gallery th,
+.excel-theme-gallery td {
+  padding: 1rem;
+  border: 0;
+  border-bottom: 1px solid var(--border-general);
+  vertical-align: middle;
+  background: var(--background);
+}
+
+.excel-theme-gallery tr {
+  background: var(--background);
+}
+
+.excel-theme-gallery thead th {
+  padding-top: 0;
+  padding-bottom: 0.65rem;
+  color: var(--text-dim);
+  font-size: 0.875rem;
+}
+
+.excel-theme-gallery th:first-child {
+  width: 30%;
+  padding-left: 0;
+}
+
+.excel-theme-gallery td,
+.excel-theme-gallery thead th:last-child {
+  padding-right: 0;
+}
+
+.excel-theme-gallery tbody th {
+  font-weight: normal;
+}
+
+.excel-theme-name {
+  display: block;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.excel-theme-look,
+.excel-theme-fit {
+  margin: 0.6rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.excel-theme-fit {
+  color: var(--text-dim);
+}
+
+.excel-theme-fit span {
+  font-weight: 600;
+}
+
+.excel-theme-gallery td a {
+  display: block;
+}
+
+.excel-theme-gallery a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 4px;
+}
+
+.excel-theme-gallery img {
+  display: block;
+  width: 100%;
+  max-height: none;
+  height: auto;
+  margin: 0;
+  border: 1px solid var(--border-general);
+  box-sizing: border-box;
+  animation: none;
+}
+
+@media screen and (max-width: 900px) {
+  .excel-theme-gallery,
+  .excel-theme-gallery tbody,
+  .excel-theme-gallery tr,
+  .excel-theme-gallery th,
+  .excel-theme-gallery td {
+    display: block !important;
+  }
+
+  .excel-theme-gallery thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .excel-theme-gallery caption {
+    display: block;
+  }
+
+  .excel-theme-gallery th:first-child {
+    width: auto;
+  }
+
+  .excel-theme-gallery tbody th {
+    padding: 1.2rem 0 0.7rem;
+    border-bottom: 0;
+  }
+
+  .excel-theme-gallery td {
+    padding: 0 0 1.2rem;
+  }
+
+  .excel-theme-look,
+  .excel-theme-fit {
+    margin-top: 0.35rem;
+  }
+}

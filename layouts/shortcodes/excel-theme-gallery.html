@@ -1,0 +1,35 @@
+{{- $resource := .Page.Resources.Get "themes.json" -}}
+{{- if not $resource -}}
+  {{- errorf "excel-theme-gallery requires themes.json in the page bundle: %s" .Page.File.Path -}}
+{{- else -}}
+  {{- $themes := $resource | transform.Unmarshal -}}
+  {{- $css := resources.Get "css/excel_theme_gallery.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<table class="excel-theme-gallery">
+  <caption>Ten custom spreadsheet styles, shown with the same sample data</caption>
+  <thead>
+    <tr><th scope="col">Theme and suggested uses</th><th scope="col">Worksheet preview</th></tr>
+  </thead>
+  <tbody>
+    {{- range $themes -}}
+      {{- $image := $.Page.Resources.Get (printf "samples/%s.svg" .slug) -}}
+      {{- if or (not $image) (not .name) (not .look) (not .fit) -}}
+        {{- errorf "Incomplete Excel theme in %s: %s" $.Page.File.Path .slug -}}
+      {{- else }}
+    <tr>
+      <th scope="row">
+        <span class="excel-theme-name">{{ .name }}</span>
+        <p class="excel-theme-look">{{ .look }}</p>
+        <p class="excel-theme-fit"><span>Good fit:</span> {{ .fit }}</p>
+      </th>
+      <td>
+        <a href="{{ $image.RelPermalink }}" aria-label="View {{ .name }} worksheet preview at full size">
+          <img src="{{ $image.RelPermalink }}" alt="{{ .name }} worksheet mockup: {{ .look }} Q1 budget totals $30,000; actual spending totals $28,200. The Design row is labeled Review because spending exceeds its budget." width="720" height="400" loading="lazy" decoding="async">
+        </a>
+      </td>
+    </tr>
+      {{- end -}}
+    {{- end }}
+  </tbody>
+</table>
+{{- end -}}

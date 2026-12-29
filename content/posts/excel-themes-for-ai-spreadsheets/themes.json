@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "corporate-blue",
+    "name": "Corporate Blue",
+    "look": "Navy headers, pale blue accents and a white background.",
+    "fit": "Business reports, project trackers.",
+    "colors": { "paper": "#FFFFFF", "ink": "#172B4D", "header": "#17365D", "headerText": "#FFFFFF", "band": "#EAF2F8", "total": "#D6E5F3", "accent": "#2F75B5", "review": "#D6E5F3", "grid": "#CDD9E5" }
+  },
+  {
+    "slug": "modern-teal",
+    "name": "Modern Teal",
+    "look": "Deep teal headers, aqua highlights and light gray surroundings.",
+    "fit": "Operational dashboards.",
+    "colors": { "paper": "#F5F7F8", "ink": "#153C40", "header": "#0D5257", "headerText": "#FFFFFF", "band": "#E0F4F1", "total": "#B9E4DE", "accent": "#087F8C", "review": "#B9E4DE", "grid": "#C9DDDD" }
+  },
+  {
+    "slug": "minimal-gray",
+    "name": "Minimal Gray",
+    "look": "Charcoal headers, white cells and subtle gray fills.",
+    "fit": "Clean tables, printable reports.",
+    "colors": { "paper": "#FFFFFF", "ink": "#292D32", "header": "#333333", "headerText": "#FFFFFF", "band": "#F3F4F5", "total": "#E5E7EB", "accent": "#626970", "review": "#E5E7EB", "grid": "#D5D8DC" }
+  },
+  {
+    "slug": "financial-classic",
+    "name": "Financial Classic",
+    "look": "Navy and white, with restrained highlights and ruled totals.",
+    "fit": "Budgets, forecasts, financial models.",
+    "colors": { "paper": "#FFFFFF", "ink": "#183153", "header": "#183153", "headerText": "#FFFFFF", "band": "#FFFFFF", "total": "#FFFFFF", "accent": "#183153", "review": "#E9EEF5", "grid": "#D5DEE8" }
+  },
+  {
+    "slug": "forest-green",
+    "name": "Forest Green",
+    "look": "Dark green headers, sage row fills and a cream background.",
+    "fit": "Planning, sustainability reports.",
+    "colors": { "paper": "#FFFDF5", "ink": "#263E2A", "header": "#244A34", "headerText": "#FFFFFF", "band": "#EEF2E7", "total": "#DDE6D5", "accent": "#54734B", "review": "#DDE6D5", "grid": "#D1DCCB" }
+  },
+  {
+    "slug": "executive-slate",
+    "name": "Executive Slate",
+    "look": "Slate blue headers, charcoal text and muted accents.",
+    "fit": "Executive summaries, KPI reports.",
+    "colors": { "paper": "#F8FAFC", "ink": "#26323D", "header": "#465D79", "headerText": "#FFFFFF", "band": "#EDF1F5", "total": "#DDE3EA", "accent": "#637FA0", "review": "#DEE6ED", "grid": "#CED7E0" }
+  },
+  {
+    "slug": "warm-earth",
+    "name": "Warm Earth",
+    "look": "Terracotta headers, sand fills and warm neutrals.",
+    "fit": "People reports, creative planning.",
+    "colors": { "paper": "#FBF6F0", "ink": "#4D342B", "header": "#A64832", "headerText": "#FFFFFF", "band": "#F4E7D9", "total": "#E9D5C1", "accent": "#A64832", "review": "#E9D5C1", "grid": "#DFCCBB" }
+  },
+  {
+    "slug": "purple-accent",
+    "name": "Purple Accent",
+    "look": "Deep purple headers, lavender highlights and white cells.",
+    "fit": "Product and marketing reports.",
+    "colors": { "paper": "#FFFFFF", "ink": "#35234C", "header": "#56327E", "headerText": "#FFFFFF", "band": "#F2ECF8", "total": "#E3D7F1", "accent": "#7652A3", "review": "#E3D7F1", "grid": "#D9CCE8" }
+  },
+  {
+    "slug": "pastel-light",
+    "name": "Pastel Light",
+    "look": "Soft blue, mint, peach and lavender fills with dark text.",
+    "fit": "Schedules, calendars, personal trackers.",
+    "colors": { "paper": "#FFFFFF", "ink": "#344052", "header": "#DCEAF8", "headerText": "#344052", "band": "#F1F8F5", "total": "#EDE5F7", "accent": "#71608D", "review": "#FCE6D8", "grid": "#D9E1E8", "headerCells": ["#DCEAF8", "#DDF0E7", "#FCE6D8", "#EDE5F7"] }
+  },
+  {
+    "slug": "high-contrast",
+    "name": "High Contrast",
+    "look": "Black and white with a bold yellow accent.",
+    "fit": "Clear status reporting, presentations.",
+    "colors": { "paper": "#FFFFFF", "ink": "#111111", "header": "#111111", "headerText": "#FFFFFF", "band": "#FFFFFF", "total": "#FFE45C", "accent": "#111111", "review": "#FFE45C", "grid": "#909090" }
+  }
+]
