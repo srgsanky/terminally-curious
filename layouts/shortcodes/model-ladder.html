@@ -1,0 +1,54 @@
+{{- $resource := .Page.Resources.Get "ladder.json" -}}
+{{- if not $resource -}}
+  {{- errorf "model-ladder requires ladder.json in the page bundle: %s" .Page.File.Path -}}
+{{- else -}}
+  {{- $models := ($resource | transform.Unmarshal).models -}}
+  {{- /* Height is the output price on a log scale running from $0.50 to $40. */ -}}
+  {{- $min := 0.5 -}}
+  {{- $max := 40.0 -}}
+  {{- $span := math.Log (div $max $min) -}}
+  {{- $providers := slice
+    (dict "name" "OpenAI" "label" "OpenAI" "class" "openai")
+    (dict "name" "Anthropic" "label" "Anthropic" "class" "anthropic")
+    (dict "name" "Google" "label" "Gemini" "class" "google") -}}
+  {{- range $models -}}
+    {{- $price := float .output -}}
+    {{- if or (lt $price $min) (gt $price $max) (not (in (slice "OpenAI" "Anthropic" "Google") .company)) (not .name) (not .version) (not .input) -}}
+      {{- errorf "Invalid model or output price outside $%v-$%v in %s: %v" $min $max $.Page.File.Path . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $css := resources.Get "css/model_launch_timeline.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<figure class="model-ladder">
+  <figcaption>Within each provider, higher is more capable and more expensive. Height shows the output price per million tokens, on a log scale.</figcaption>
+  <div class="model-ladder-head">
+    {{- range $providers }}
+    <span><span class="model-launch-key {{ .class }}" aria-hidden="true"></span>{{ .label }}</span>
+    {{- end }}
+  </div>
+  <div class="model-ladder-plot">
+    <div class="model-ladder-axis" aria-hidden="true">
+      {{- range slice "0.50" "1" "2" "5" "10" "20" "40" }}
+      <span style="bottom: {{ printf "%.2f" (mul 100 (div (math.Log (div (float .) $min)) $span)) }}%">${{ . }}</span>
+      {{- end }}
+    </div>
+    {{- range $providers }}
+    {{- $provider := . }}
+    {{- $rungs := sort (where $models "company" .name) "output" -}}
+    {{- $positions := slice -}}
+    {{- range $rungs -}}
+      {{- $positions = $positions | append (mul 100 (div (math.Log (div (float .output) $min)) $span)) -}}
+    {{- end }}
+    <ul class="model-ladder-column" aria-label="{{ .label }} models" style="--rail-bottom: {{ printf "%.2f" (math.Min $positions) }}%; --rail-top: {{ printf "%.2f" (sub 100 (math.Max $positions)) }}%">
+      {{- range $rungs }}
+      <li style="bottom: {{ printf "%.2f" (mul 100 (div (math.Log (div (float .output) $min)) $span)) }}%" title="{{ .version }}: ${{ .input }} input, ${{ .output }} output per million tokens">
+        <span class="model-launch-key {{ $provider.class }}" aria-hidden="true"></span>
+        <span class="model-ladder-name">{{ .name }}</span>
+        <span class="model-ladder-price">${{ .input }}/${{ .output }}</span>
+      </li>
+      {{- end }}
+    </ul>
+    {{- end }}
+  </div>
+</figure>
+{{- end -}}

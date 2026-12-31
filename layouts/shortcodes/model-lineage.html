@@ -1,0 +1,52 @@
+{{- $resource := .Page.Resources.Get "lineage.json" -}}
+{{- if not $resource -}}
+  {{- errorf "model-lineage requires lineage.json in the page bundle: %s" .Page.File.Path -}}
+{{- else -}}
+  {{- $groups := ($resource | transform.Unmarshal).providers -}}
+  {{- $providers := dict
+    "OpenAI" (dict "label" "OpenAI" "class" "openai")
+    "Anthropic" (dict "label" "Anthropic" "class" "anthropic")
+    "Google" (dict "label" "Google Gemini" "class" "google") -}}
+  {{- $css := resources.Get "css/model_launch_timeline.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<figure class="model-lineage">
+  <figcaption>Within each provider, lines run from the cheapest model to the most capable. Versions run from oldest to newest, left to right. Each box is a model name, and an arrow marks a change of name. The filled version is the current one.</figcaption>
+  {{- range $group := $groups }}
+  {{- $provider := index $providers $group.company -}}
+  {{- if not $provider -}}
+    {{- errorf "Unknown provider in %s: %v" $.Page.File.Path $group.company -}}
+  {{- end }}
+  <section class="model-lineage-group {{ $provider.class }}" aria-label="{{ $provider.label }}">
+    <p class="model-lineage-title"><span class="model-launch-key {{ $provider.class }}" aria-hidden="true"></span>{{ $provider.label }}</p>
+    {{- range $line := $group.lines }}
+    {{- $segments := len $line.segments }}
+      <ol class="model-lineage-chain">
+        {{- range $i, $segment := $line.segments }}
+        {{- $versions := len $segment.versions }}
+        <li class="model-lineage-segment">
+          {{- if $i }}
+          <span class="model-lineage-arrow{{ if $segment.inferred }} inferred{{ end }}" role="img" aria-label="{{ if $segment.inferred }}same role, taken over by{{ else }}replaced by{{ end }}"></span>
+          {{- end }}
+          <div class="model-lineage-box">
+            <span class="model-lineage-name">{{ $segment.name }}</span>
+            <ol class="model-lineage-versions">
+              {{- range $j, $version := $segment.versions }}
+              {{- $date := time.AsTime (printf "%s-01" $version.date) }}
+              {{- $current := and (eq (add $i 1) $segments) (eq (add $j 1) $versions) }}
+              <li{{ if $current }} class="current" aria-current="true"{{ end }}>
+                {{- with $version.version }}
+                <span class="model-lineage-version">{{ . }}</span>
+                {{- end }}
+                <time datetime="{{ $version.date }}">{{ $date.Format "Jan" }} ’{{ $date.Format "06" }}</time>
+              </li>
+              {{- end }}
+            </ol>
+          </div>
+        </li>
+        {{- end }}
+      </ol>
+    {{- end }}
+  </section>
+  {{- end }}
+</figure>
+{{- end -}}

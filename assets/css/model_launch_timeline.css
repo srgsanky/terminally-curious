@@ -1,4 +1,6 @@
-.model-launch-timeline {
+.model-launch-timeline,
+.model-ladder,
+.model-lineage {
   --launch-openai: #2768b7;
   --launch-anthropic: #b85b0b;
   --launch-google: #248346;
@@ -9,7 +11,9 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  .model-launch-timeline {
+  .model-launch-timeline,
+  .model-ladder,
+  .model-lineage {
     --launch-openai: #83baff;
     --launch-anthropic: #f5a260;
     --launch-google: #74d58b;
@@ -210,4 +214,232 @@
   .model-launch-provider {
     display: block;
   }
+}
+
+.model-ladder {
+  --ladder-axis: 2.75rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.model-ladder figcaption {
+  margin-bottom: 1rem;
+  color: var(--text-dim);
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.model-ladder-head,
+.model-ladder-plot {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 0.5rem;
+  padding-left: var(--ladder-axis);
+  font-size: 0.875rem;
+}
+
+.model-ladder-head {
+  margin-bottom: 1.25rem;
+}
+
+.model-ladder-plot {
+  position: relative;
+  height: 24rem;
+  margin-bottom: 1rem;
+}
+
+.model-ladder-axis {
+  position: absolute;
+  inset: 0;
+}
+
+.model-ladder-axis span {
+  position: absolute;
+  right: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  color: var(--text-dim);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  transform: translateY(50%);
+}
+
+.model-ladder-axis span::after {
+  position: absolute;
+  right: 0;
+  left: calc(var(--ladder-axis) - 0.25rem);
+  height: 1px;
+  background: var(--border-general);
+  content: "";
+}
+
+.model-ladder .model-ladder-column {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.model-ladder-column::before {
+  position: absolute;
+  top: var(--rail-top);
+  bottom: var(--rail-bottom);
+  left: 4px;
+  width: 2px;
+  margin-left: -0.5px;
+  background: var(--text-dim);
+  opacity: 0.5;
+  content: "";
+}
+
+.model-ladder-column li {
+  position: absolute;
+  left: 0;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  transform: translateY(50%);
+}
+
+.model-ladder-column .model-launch-key {
+  margin-right: 4px;
+}
+
+.model-ladder-name,
+.model-ladder-price {
+  padding: 0 4px;
+  background: var(--background);
+}
+
+.model-ladder-name {
+  font-weight: 600;
+}
+
+.model-ladder-price {
+  color: var(--text-dim);
+}
+
+@media (max-width: 600px) {
+  .model-ladder-price {
+    display: none;
+  }
+}
+
+.model-lineage {
+  margin: 1.5rem 0 2rem;
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.model-lineage figcaption {
+  color: var(--text-dim);
+  text-align: left;
+}
+
+.model-lineage-group {
+  --line-color: var(--launch-openai);
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-general);
+}
+
+.model-lineage .model-lineage-title {
+  margin: 0 0 0.5rem;
+  font-weight: 600;
+}
+
+.model-lineage-group.anthropic {
+  --line-color: var(--launch-anthropic);
+}
+
+.model-lineage-group.google {
+  --line-color: var(--launch-google);
+}
+
+.model-lineage ol {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.model-lineage li {
+  margin: 0;
+}
+
+.model-lineage .model-lineage-chain {
+  row-gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.model-lineage-segment {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+}
+
+.model-lineage-box {
+  min-width: 0;
+  padding: 0.25rem 0.375rem 0.375rem;
+  border: 1px solid var(--border-general);
+  border-radius: 6px;
+}
+
+.model-lineage-name {
+  display: block;
+  padding: 0 0.25rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+}
+
+.model-lineage-versions li {
+  padding: 0.125rem 0.25rem;
+  border-radius: 4px;
+  line-height: 1.125rem;
+  text-align: center;
+}
+
+.model-lineage-versions time {
+  display: block;
+  color: var(--text-dim);
+  font-size: 0.6875rem;
+  line-height: 0.875rem;
+  white-space: nowrap;
+}
+
+.model-lineage-versions .current {
+  background: var(--line-color);
+  color: var(--background);
+  font-weight: 600;
+}
+
+.model-lineage-versions .current time {
+  color: inherit;
+}
+
+.model-lineage-arrow {
+  position: relative;
+  flex: 0 0 1.25rem;
+  height: 0;
+  margin: 0 0.25rem;
+  border-top: 2px solid var(--text-dim);
+}
+
+.model-lineage-arrow.inferred {
+  border-top-style: dashed;
+}
+
+.model-lineage-arrow::after {
+  position: absolute;
+  top: -5px;
+  right: 0;
+  width: 6px;
+  height: 6px;
+  border-top: 2px solid var(--text-dim);
+  border-right: 2px solid var(--text-dim);
+  transform: rotate(45deg);
+  content: "";
 }

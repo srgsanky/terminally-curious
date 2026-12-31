@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-30",
   "events": [
     {
       "date": "2022-11-30",
@@ -450,6 +450,13 @@
       "detail": "Gemini 4 Argon generally available to developers, enterprises and Google AI subscribers."
     },
     {
+      "date": "2026-10-26",
+      "company": "OpenAI",
+      "label": "GPT-6.1 Terra",
+      "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+      "detail": "GPT-6.1 Terra launch in the API, ChatGPT Work and Codex; not offered in Chat."
+    },
+    {
       "date": "2026-10-28",
       "company": "Google",
       "label": "4 Carbon",
@@ -483,6 +490,41 @@
       "label": "4 Neon",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
       "detail": "Gemini 4 Neon launch, slotting between Hydrogen and Carbon in capability and cost."
+    },
+    {
+      "date": "2026-12-11",
+      "company": "OpenAI",
+      "label": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "detail": "GPT-6.3 Astra launch in the API, and in ChatGPT and Codex for paid plans."
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Google",
+      "label": "Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "detail": "Gemini Titanium cybersecurity model, restricted to approved partners through the Fairwind Beacon tier."
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Google",
+      "label": "Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "detail": "Gemini Helium generally available, succeeding Gemini 4 Hydrogen; a cyber version for approved Fairwind Program accounts followed December 23."
+    },
+    {
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "label": "Opus / Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "detail": "Claude Opus 5.6 and Sonnet 5.6."
+    },
+    {
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "label": "GPT-Ada",
+      "url": "https://openai.com/index/voyager/",
+      "detail": "GPT-Ada restricted to selected partners in the OpenAI Voyager program; GPT-6.2 Cyber also introduced with restricted access."
     }
   ]
 }

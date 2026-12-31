@@ -1,0 +1,232 @@
+{
+  "providers": [
+    {
+      "company": "Anthropic",
+      "lines": [
+        {
+          "segments": [
+            {
+              "name": "Haiku",
+              "versions": [
+                { "version": "3", "date": "2024-03" },
+                { "version": "3.5", "date": "2024-11" },
+                { "version": "4.5", "date": "2025-10" },
+                { "version": "5.5", "date": "2026-10" }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "name": "Sonnet",
+              "versions": [
+                { "version": "3", "date": "2024-03" },
+                { "version": "3.5", "date": "2024-06" },
+                { "version": "3.7", "date": "2025-02" },
+                { "version": "4", "date": "2025-05" },
+                { "version": "4.5", "date": "2025-09" },
+                { "version": "4.6", "date": "2026-02" },
+                { "version": "5", "date": "2026-06" },
+                { "version": "5.5", "date": "2026-09" },
+                { "version": "5.6", "date": "2026-12" }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "name": "Opus",
+              "versions": [
+                { "version": "3", "date": "2024-03" },
+                { "version": "4", "date": "2025-05" },
+                { "version": "4.1", "date": "2025-08" },
+                { "version": "4.5", "date": "2025-11" },
+                { "version": "4.6", "date": "2026-02" },
+                { "version": "4.7", "date": "2026-04" },
+                { "version": "4.8", "date": "2026-05" },
+                { "version": "5", "date": "2026-07" },
+                { "version": "5.5", "date": "2026-09" },
+                { "version": "5.6", "date": "2026-12" }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "name": "Fable",
+              "versions": [
+                { "version": "5", "date": "2026-06" },
+                { "version": "5.1", "date": "2026-09" },
+                { "version": "5.2", "date": "2026-11" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "lines": [
+        {
+          "segments": [
+            {
+              "name": "GPT nano",
+              "versions": [
+                { "version": "5", "date": "2025-08" },
+                { "version": "5.4", "date": "2026-03" }
+              ]
+            },
+            {
+              "name": "Luna",
+              "versions": [
+                { "version": "5.6", "date": "2026-07" },
+                { "version": "6", "date": "2026-09" }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "name": "GPT mini",
+              "versions": [
+                { "version": "5", "date": "2025-08" },
+                { "version": "5.4", "date": "2026-03" }
+              ]
+            },
+            {
+              "name": "Terra",
+              "versions": [
+                { "version": "5.6", "date": "2026-07" },
+                { "version": "6.1", "date": "2026-10" }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "name": "GPT",
+              "versions": [
+                { "version": "5", "date": "2025-08" },
+                { "version": "5.1", "date": "2025-11" },
+                { "version": "5.2", "date": "2025-12" },
+                { "version": "5.4", "date": "2026-03" },
+                { "version": "5.5", "date": "2026-04" }
+              ]
+            },
+            {
+              "name": "Sol",
+              "versions": [
+                { "version": "5.6", "date": "2026-07" },
+                { "version": "6", "date": "2026-09" },
+                { "version": "6.1", "date": "2026-09" },
+                { "version": "6.2", "date": "2026-11" }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "name": "Astra",
+              "versions": [
+                { "version": "6", "date": "2026-09" },
+                { "version": "6.2", "date": "2026-11" },
+                { "version": "6.3", "date": "2026-12" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Google",
+      "lines": [
+        {
+          "segments": [
+            {
+              "name": "Flash-Lite",
+              "versions": [
+                { "version": "2.0", "date": "2025-02" },
+                { "version": "2.5", "date": "2025-06" },
+                { "version": "3.1", "date": "2026-03" },
+                { "version": "3.5", "date": "2026-07" }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "name": "Flash",
+              "versions": [
+                { "version": "1.5", "date": "2024-05" },
+                { "version": "2.0", "date": "2024-12" },
+                { "version": "2.5", "date": "2025-04" },
+                { "version": "3", "date": "2025-12" },
+                { "version": "3.5", "date": "2026-05" },
+                { "version": "3.6", "date": "2026-07" },
+                { "version": "3.7", "date": "2026-08" },
+                { "version": "3.8", "date": "2026-09" }
+              ]
+            },
+            {
+              "name": "Hydrogen",
+              "versions": [
+                { "version": "4", "date": "2026-11" }
+              ]
+            },
+            {
+              "name": "Helium",
+              "versions": [
+                { "version": "", "date": "2026-12" }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "name": "Neon",
+              "versions": [
+                { "version": "4", "date": "2026-11" }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "name": "Pro",
+              "versions": [
+                { "version": "1.0", "date": "2023-12" },
+                { "version": "1.5", "date": "2024-02" },
+                { "version": "2.0", "date": "2025-02" },
+                { "version": "2.5", "date": "2025-03" },
+                { "version": "3", "date": "2025-11" },
+                { "version": "3.1", "date": "2026-02" }
+              ]
+            },
+            {
+              "name": "Argon",
+              "versions": [
+                { "version": "4", "date": "2026-10" }
+              ],
+              "inferred": true
+            },
+            {
+              "name": "Carbon",
+              "versions": [
+                { "version": "4", "date": "2026-10" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

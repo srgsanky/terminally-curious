@@ -1,0 +1,16 @@
+{
+  "models": [
+    { "company": "OpenAI", "name": "Luna", "version": "GPT-6 Luna", "input": "0.10", "output": "0.50" },
+    { "company": "OpenAI", "name": "Terra", "version": "GPT-6.1 Terra", "input": "1", "output": "5" },
+    { "company": "OpenAI", "name": "Sol", "version": "GPT-6.2 Sol", "input": "2", "output": "10" },
+    { "company": "OpenAI", "name": "Astra", "version": "GPT-6.3 Astra", "input": "8", "output": "40" },
+    { "company": "Anthropic", "name": "Haiku", "version": "Claude Haiku 5.5", "input": "0.10", "output": "0.50" },
+    { "company": "Anthropic", "name": "Sonnet", "version": "Claude Sonnet 5.6", "input": "2", "output": "10" },
+    { "company": "Anthropic", "name": "Opus", "version": "Claude Opus 5.6", "input": "4", "output": "20" },
+    { "company": "Anthropic", "name": "Fable", "version": "Claude Fable 5.2", "input": "8", "output": "40" },
+    { "company": "Google", "name": "Flash-Lite", "version": "Gemini 3.5 Flash-Lite", "input": "0.30", "output": "2.50" },
+    { "company": "Google", "name": "Helium", "version": "Gemini Helium", "input": "1.50", "output": "7.50" },
+    { "company": "Google", "name": "Neon", "version": "Gemini 4 Neon", "input": "3", "output": "15" },
+    { "company": "Google", "name": "Carbon", "version": "Gemini 4 Carbon", "input": "4", "output": "20" }
+  ]
+}
